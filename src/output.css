@@ -8,6 +8,7 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-red-300: oklch(80.8% 0.114 19.571);
+    --color-orange-300: oklch(83.7% 0.128 66.29);
     --color-orange-400: oklch(75% 0.183 55.934);
     --color-orange-500: oklch(70.5% 0.213 47.604);
     --color-amber-200: oklch(92.4% 0.12 95.746);
@@ -268,6 +269,9 @@
   .mt-\[10px\] {
     margin-top: 10px;
   }
+  .mt-\[20px\] {
+    margin-top: 20px;
+  }
   .mt-\[30px\] {
     margin-top: 30px;
   }
@@ -298,11 +302,20 @@
   .h-\[80px\] {
     height: 80px;
   }
+  .h-\[200px\] {
+    height: 200px;
+  }
   .h-\[300px\] {
     height: 300px;
   }
+  .h-\[400px\] {
+    height: 400px;
+  }
   .w-\[10\%\] {
     width: 10%;
+  }
+  .w-\[15\%\] {
+    width: 15%;
   }
   .w-\[20\%\] {
     width: 20%;
@@ -423,6 +436,9 @@
   .p-\[10px\] {
     padding: 10px;
   }
+  .pt-\[50px\] {
+    padding-top: 50px;
+  }
   .text-center {
     text-align: center;
   }
@@ -450,6 +466,9 @@
   }
   .text-green-600 {
     color: var(--color-green-600);
+  }
+  .text-orange-300 {
+    color: var(--color-orange-300);
   }
   .text-orange-500 {
     color: var(--color-orange-500);
