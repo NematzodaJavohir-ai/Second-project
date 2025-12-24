@@ -10,7 +10,10 @@
     --color-red-300: oklch(80.8% 0.114 19.571);
     --color-orange-400: oklch(75% 0.183 55.934);
     --color-orange-500: oklch(70.5% 0.213 47.604);
+    --color-amber-200: oklch(92.4% 0.12 95.746);
     --color-amber-300: oklch(87.9% 0.169 91.605);
+    --color-amber-400: oklch(82.8% 0.189 84.429);
+    --color-green-500: oklch(72.3% 0.219 149.579);
     --color-green-600: oklch(62.7% 0.194 149.214);
     --color-gray-300: oklch(87.2% 0.01 258.338);
     --color-gray-400: oklch(70.7% 0.022 261.325);
@@ -196,6 +199,9 @@
   .bottom-\[120px\] {
     bottom: 120px;
   }
+  .bottom-\[200px\] {
+    bottom: 200px;
+  }
   .bottom-\[220px\] {
     bottom: 220px;
   }
@@ -205,6 +211,27 @@
   .bottom-\[230px\] {
     bottom: 230px;
   }
+  .bottom-\[300px\] {
+    bottom: 300px;
+  }
+  .bottom-\[500px\] {
+    bottom: 500px;
+  }
+  .bottom-\[530px\] {
+    bottom: 530px;
+  }
+  .bottom-\[550px\] {
+    bottom: 550px;
+  }
+  .bottom-\[560px\] {
+    bottom: 560px;
+  }
+  .bottom-\[570px\] {
+    bottom: 570px;
+  }
+  .bottom-\[55450px\] {
+    bottom: 55450px;
+  }
   .left-\[20px\] {
     left: 20px;
   }
@@ -213,6 +240,15 @@
   }
   .left-\[40px\] {
     left: 40px;
+  }
+  .left-\[300px\] {
+    left: 300px;
+  }
+  .left-\[400px\] {
+    left: 400px;
+  }
+  .left-\[500px\] {
+    left: 500px;
   }
   .left-\[820px\] {
     left: 820px;
@@ -265,6 +301,9 @@
   .h-\[300px\] {
     height: 300px;
   }
+  .w-\[10\%\] {
+    width: 10%;
+  }
   .w-\[20\%\] {
     width: 20%;
   }
@@ -298,6 +337,12 @@
   .w-\[85\%\] {
     width: 85%;
   }
+  .w-\[90\%\] {
+    width: 90%;
+  }
+  .w-\[93\%\] {
+    width: 93%;
+  }
   .w-\[95\%\] {
     width: 95%;
   }
@@ -321,6 +366,12 @@
   }
   .items-center {
     align-items: center;
+  }
+  .justify-around {
+    justify-content: space-around;
+  }
+  .justify-between {
+    justify-content: space-between;
   }
   .justify-center {
     justify-content: center;
@@ -354,8 +405,14 @@
   .bg-\[\#E9FBF9\] {
     background-color: #E9FBF9;
   }
+  .bg-amber-200 {
+    background-color: var(--color-amber-200);
+  }
   .bg-amber-300 {
     background-color: var(--color-amber-300);
+  }
+  .bg-amber-400 {
+    background-color: var(--color-amber-400);
   }
   .bg-orange-400 {
     background-color: var(--color-orange-400);
@@ -365,6 +422,9 @@
   }
   .p-\[10px\] {
     padding: 10px;
+  }
+  .text-center {
+    text-align: center;
   }
   .text-2xl {
     font-size: var(--text-2xl);
@@ -384,6 +444,9 @@
   }
   .text-gray-400 {
     color: var(--color-gray-400);
+  }
+  .text-green-500 {
+    color: var(--color-green-500);
   }
   .text-green-600 {
     color: var(--color-green-600);
