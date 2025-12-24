@@ -191,8 +191,26 @@
   .top-\[30px\] {
     top: 30px;
   }
+  .top-\[100px\] {
+    top: 100px;
+  }
+  .top-\[200px\] {
+    top: 200px;
+  }
+  .top-\[250px\] {
+    top: 250px;
+  }
+  .top-\[300px\] {
+    top: 300px;
+  }
+  .top-\[350px\] {
+    top: 350px;
+  }
   .top-\[400px\] {
     top: 400px;
+  }
+  .top-\[600px\] {
+    top: 600px;
   }
   .bottom-\[50px\] {
     bottom: 50px;
@@ -290,8 +308,14 @@
   .mb-\[30px\] {
     margin-bottom: 30px;
   }
+  .block {
+    display: block;
+  }
   .flex {
     display: flex;
+  }
+  .hidden {
+    display: none;
   }
   .table {
     display: table;
@@ -310,6 +334,9 @@
   }
   .h-\[400px\] {
     height: 400px;
+  }
+  .w-\[5\%\] {
+    width: 5%;
   }
   .w-\[10\%\] {
     width: 10%;
@@ -341,8 +368,17 @@
   .w-\[45\%\] {
     width: 45%;
   }
+  .w-\[50\%\] {
+    width: 50%;
+  }
+  .w-\[55\%\] {
+    width: 55%;
+  }
   .w-\[70\%\] {
     width: 70%;
+  }
+  .w-\[75\%\] {
+    width: 75%;
   }
   .w-\[80\%\] {
     width: 80%;
@@ -362,6 +398,12 @@
   .w-\[96\%\] {
     width: 96%;
   }
+  .w-\[100\%\] {
+    width: 100%;
+  }
+  .w-\[675\%\] {
+    width: 675%;
+  }
   .flex-grow {
     flex-grow: 1;
   }
@@ -376,6 +418,9 @@
   }
   .resize {
     resize: both;
+  }
+  .flex-col {
+    flex-direction: column;
   }
   .items-center {
     align-items: center;
@@ -400,6 +445,9 @@
   }
   .gap-\[90px\] {
     gap: 90px;
+  }
+  .overflow-x-hidden {
+    overflow-x: hidden;
   }
   .rounded-2xl {
     border-radius: var(--radius-2xl);
@@ -482,6 +530,42 @@
   .outline {
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
+  }
+  .md\:relative {
+    @media (width >= 48rem) {
+      position: relative;
+    }
+  }
+  .md\:top-\[400px\] {
+    @media (width >= 48rem) {
+      top: 400px;
+    }
+  }
+  .md\:block {
+    @media (width >= 48rem) {
+      display: block;
+    }
+  }
+  .md\:w-\[15\%\] {
+    @media (width >= 48rem) {
+      width: 15%;
+    }
+  }
+  .md\:w-\[20\%\] {
+    @media (width >= 48rem) {
+      width: 20%;
+    }
+  }
+  .md\:w-\[25\%\] {
+    @media (width >= 48rem) {
+      width: 25%;
+    }
+  }
+  .md\:text-5xl {
+    @media (width >= 48rem) {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
   }
 }
 @property --tw-rotate-x {
