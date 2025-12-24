@@ -7,20 +7,20 @@
       "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
-    --color-orange-300: oklch(83.7% 0.128 66.29);
     --color-orange-400: oklch(75% 0.183 55.934);
     --color-orange-500: oklch(70.5% 0.213 47.604);
-    --color-amber-200: oklch(92.4% 0.12 95.746);
     --color-amber-300: oklch(87.9% 0.169 91.605);
+    --color-green-600: oklch(62.7% 0.194 149.214);
+    --color-gray-300: oklch(87.2% 0.01 258.338);
+    --color-gray-400: oklch(70.7% 0.022 261.325);
     --color-white: #fff;
     --text-2xl: 1.5rem;
     --text-2xl--line-height: calc(2 / 1.5);
     --text-3xl: 1.875rem;
     --text-3xl--line-height: calc(2.25 / 1.875);
-    --text-4xl: 2.25rem;
-    --text-4xl--line-height: calc(2.5 / 2.25);
     --text-5xl: 3rem;
     --text-5xl--line-height: 1;
+    --radius-2xl: 1rem;
     --radius-3xl: 1.5rem;
     --default-font-family: var(--font-sans);
     --default-mono-font-family: var(--font-mono);
@@ -181,65 +181,38 @@
   .relative {
     position: relative;
   }
-  .top-\[3\\00px\] {
-    top: 3\00px;
-  }
   .top-\[30px\] {
     top: 30px;
-  }
-  .top-\[70px\] {
-    top: 70px;
-  }
-  .top-\[100px\] {
-    top: 100px;
-  }
-  .top-\[300px\] {
-    top: 300px;
   }
   .top-\[400px\] {
     top: 400px;
   }
-  .left-\[00px\] {
-    left: 00px;
+  .bottom-\[50px\] {
+    bottom: 50px;
   }
-  .left-\[100px\] {
-    left: 100px;
+  .bottom-\[120px\] {
+    bottom: 120px;
   }
-  .left-\[600px\] {
-    left: 600px;
+  .bottom-\[220px\] {
+    bottom: 220px;
   }
-  .left-\[700px\] {
-    left: 700px;
+  .bottom-\[223px\] {
+    bottom: 223px;
   }
-  .left-\[800px\] {
-    left: 800px;
+  .bottom-\[230px\] {
+    bottom: 230px;
+  }
+  .left-\[20px\] {
+    left: 20px;
+  }
+  .left-\[23px\] {
+    left: 23px;
+  }
+  .left-\[40px\] {
+    left: 40px;
   }
   .left-\[820px\] {
     left: 820px;
-  }
-  .left-\[830px\] {
-    left: 830px;
-  }
-  .left-\[840px\] {
-    left: 840px;
-  }
-  .left-\[900px\] {
-    left: 900px;
-  }
-  .z-0 {
-    z-index: 0;
-  }
-  .z-10 {
-    z-index: 10;
-  }
-  .z-\[-1\] {
-    z-index: -1;
-  }
-  .z-\[-2\] {
-    z-index: -2;
-  }
-  .z-\[0\] {
-    z-index: 0;
   }
   .z-\[1\] {
     z-index: 1;
@@ -253,17 +226,20 @@
   .m-auto {
     margin: auto;
   }
+  .mt-\[40px\] {
+    margin-top: 40px;
+  }
+  .mt-\[100px\] {
+    margin-top: 100px;
+  }
+  .mt-\[200px\] {
+    margin-top: 200px;
+  }
   .flex {
     display: flex;
   }
   .table {
     display: table;
-  }
-  .h-\[40px\] {
-    height: 40px;
-  }
-  .h-\[60px\] {
-    height: 60px;
   }
   .h-\[70px\] {
     height: 70px;
@@ -271,20 +247,11 @@
   .h-\[80px\] {
     height: 80px;
   }
-  .h-\[100px\] {
-    height: 100px;
+  .h-\[300px\] {
+    height: 300px;
   }
-  .h-\[200px\] {
-    height: 200px;
-  }
-  .w-\[0\%\] {
-    width: 0%;
-  }
-  .w-\[9\%\] {
-    width: 9%;
-  }
-  .w-\[15\%\] {
-    width: 15%;
+  .w-\[20\%\] {
+    width: 20%;
   }
   .w-\[25\%\] {
     width: 25%;
@@ -295,20 +262,14 @@
   .w-\[40\%\] {
     width: 40%;
   }
-  .w-\[90\%\] {
-    width: 90%;
+  .w-\[45\%\] {
+    width: 45%;
   }
   .w-\[95\%\] {
     width: 95%;
   }
   .w-\[96\%\] {
     width: 96%;
-  }
-  .w-\[98\%\] {
-    width: 98%;
-  }
-  .w-\[100\%\] {
-    width: 100%;
   }
   .flex-grow {
     flex-grow: 1;
@@ -334,6 +295,12 @@
   .gap-\[20px\] {
     gap: 20px;
   }
+  .gap-\[60px\] {
+    gap: 60px;
+  }
+  .rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
   .rounded-3xl {
     border-radius: var(--radius-3xl);
   }
@@ -341,14 +308,12 @@
     border-style: var(--tw-border-style);
     border-width: 1px;
   }
+  .border-2 {
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+  }
   .bg-\[\#E9FBF9\] {
     background-color: #E9FBF9;
-  }
-  .bg-amber-200 {
-    background-color: var(--color-amber-200);
-  }
-  .bg-amber-300 {
-    background-color: var(--color-amber-300);
   }
   .bg-orange-400 {
     background-color: var(--color-orange-400);
@@ -364,16 +329,15 @@
     font-size: var(--text-3xl);
     line-height: var(--tw-leading, var(--text-3xl--line-height));
   }
-  .text-4xl {
-    font-size: var(--text-4xl);
-    line-height: var(--tw-leading, var(--text-4xl--line-height));
-  }
   .text-5xl {
     font-size: var(--text-5xl);
     line-height: var(--tw-leading, var(--text-5xl--line-height));
   }
-  .text-orange-300 {
-    color: var(--color-orange-300);
+  .text-gray-400 {
+    color: var(--color-gray-400);
+  }
+  .text-green-600 {
+    color: var(--color-green-600);
   }
   .text-orange-500 {
     color: var(--color-orange-500);
